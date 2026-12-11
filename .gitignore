@@ -1,0 +1,9 @@
+# Environnement virtuel (comme node_modules chez le prof)
+.venv/
+
+# Caches générés par Python et pytest
+__pycache__/
+.pytest_cache/
+
+# Configuration de PyCharm
+.idea/
