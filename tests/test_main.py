@@ -11,4 +11,6 @@ def test_returns_the_number_for_a_single_number():
 def test_returns_the_sum_of_two_numbers():
     assert add("1,2") == 3
 
-
+# Test 4 : plus de 2 nombres → la somme de tous
+def test_returns_the_sum_of_many_numbers():
+    assert add("1,2,3,4,5") == 15
