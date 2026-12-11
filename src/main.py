@@ -1,2 +1,4 @@
 def add(numbers: str) -> int:
-    return 0
+    if numbers == "":
+        return 0
+    return sum(int(part) for part in numbers.split(","))
